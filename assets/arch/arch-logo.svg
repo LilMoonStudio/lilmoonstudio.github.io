@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="18 18 72 72">
+  <!-- Arch app symbol. Paths copied unchanged from score-tracker android/app/src/main/res/drawable/ic_launcher_foreground.xml
+       (adaptive icon: black background, visible area 18..90 of the 108 viewport). Do not redraw or recolour. -->
+  <rect x="18" y="18" width="72" height="72" fill="#000000"/>
+  <path d="M34,74 L34,52 A20,20 0 0 1 74,52 L74,74" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="M46,62h4v12h-4z M52,62h4v12h-4z M58,62h4v12h-4z" fill="#FFFFFF"/>
+</svg>
